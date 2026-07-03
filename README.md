@@ -1,10 +1,10 @@
 <h1>Hi, I'm MathCraft</h1>
 
-### A student developer focused on local-first Math OCR from China.
+### A student developer exploring mathematics, history, and thoughtful tools.
 
-- Currently working on Math OCR, document automation, and Office-native tooling.
-- Ask me about ONNX Runtime, PyQt6, LaTeX, C# / VSTO, and C++ COM/OLE.
-- I write math notes and demos on [Bilibili](https://space.bilibili.com/3546384531720558).
+- I build local-first tools for math writing, OCR, and document automation.
+- I enjoy turning abstract ideas into usable software, from models to native desktop workflows.
+- I write about mathematics, projects, and history on [Bilibili](https://space.bilibili.com/3546384531720558).
 
 ### Connect with me
 
