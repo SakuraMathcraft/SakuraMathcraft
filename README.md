@@ -1,10 +1,10 @@
 <h1>Hi, I'm MathCraft</h1>
 
-### A student developer exploring mathematics, history, and thoughtful tools.
+### A student developer interested in mathematics, Minecraft, and thoughtful tools.
 
 - I build local-first tools for math writing, OCR, and document automation.
 - I enjoy turning abstract ideas into usable software, from models to native desktop workflows.
-- I write about mathematics, projects, and history on [Bilibili](https://space.bilibili.com/3546384531720558).
+- I share math notes and project demos on [Bilibili](https://space.bilibili.com/3546384531720558); history stays mostly as a reading interest.
 
 ### Connect with me
 
